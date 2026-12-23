@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:철원 한탄강 얼음트레킹
+BEGIN:VEVENT
+UID:hantangang-day-20270116@travel.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270215
+SUMMARY:철원 한탄강 얼음트레킹
+DESCRIPTION:https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fs
+ tvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

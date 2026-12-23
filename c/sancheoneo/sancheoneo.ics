@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:얼음나라화천 산천어축제
+BEGIN:VEVENT
+UID:sancheoneo-day-20270109@travel.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270201
+SUMMARY:얼음나라화천 산천어축제
+DESCRIPTION:https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fs
+ tvlCntntsId=02a1c2ab-bce7-404a-9c8f-4eb4ac69acb3\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
