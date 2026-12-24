@@ -9,9 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270210
 SUMMARY:평창송어축제
-DESCRIPTION:https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fs
- tvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:https://festival700.or.kr/\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
