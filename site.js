@@ -87,9 +87,20 @@ const J='ㄱㄲㄴㄷㄸㄹㅁㅂㅃㅅㅆㅇㅈㅉㅊㅋㅌㅍㅎ',ha=k=>String
 const rx=t=>new RegExp([...t].map((c,i,a)=>{const j=J.indexOf(c),k=c.charCodeAt(0)-44032;return j>=0?`[${c}${ha(j*588)}-${ha(j*588+587)}]`:i===a.length-1&&k>=0&&k<11172&&k%28===0?`[${c}-${ha(k+27)}]`:c.replace(/[^\w가-힣]/g,'\\$&')}).join(''));
 const hit=(e,x)=>rx(x).test(/[ㄱ-ㅎ]/.test(x)?`${e.dataset.n} ${e.dataset.r}`.toLowerCase():e.dataset.t);
 let F=null,order=()=>{},asked='';const flt=$('.flt'),terms=()=>F.q.trim().toLowerCase().split(/\s+/).filter(Boolean),own=(e,t)=>t.every(x=>rx(x).test(e.dataset.n.toLowerCase()))?2:t.every(x=>rx(x).test(e.dataset.t.split('‖')[0]))?1:0;
+// what the site has besides the items: guides, tools, themes, dishes, books (find/more.json, read when something is typed)
+const xt=$('#xt');let ex=null,had='';
+function wide(t){const q=t.join(' ');if(!xt||!q){if(xt)xt.hidden=true;had='';return 0}
+ if(!ex){ex=[];fetch('more.json').then(r=>r.json()).then(j=>{ex=j;had='';show()}).catch(()=>{})}
+ if(q!==had){had=q;const R=t.map(rx),low=s=>s.toLowerCase(),all=s=>R.every(r=>r.test(low(s))),thin=q.length<2||/[ㄱ-ㅎ]/.test(q),
+  cut=s=>{const i=Math.min(...R.map(r=>low(s).search(r)));return s.length<80?s:(i>24?'…'+s.slice(i-24,i+56):s.slice(0,80))+'…'},
+  G=ex.map(([g,u,L])=>[g,L.map(([h,n,s,w,d])=>{const l=!thin&&w&&w.split('\n').find(all),at=x=>Math.min(.9,Math.max(0,low(x).search(R[0]))/50),k=all(n)?3-at(n):thin?0:all(n+' '+s)?2:l?d===0?1-at(l):1:0;return[k,u+h,n,k===1&&d!==0?cut(l.split('|').map((c,i)=>c&&(i?d[i]+' '+c:c)).filter(Boolean).join(' · ')):s]}).filter(x=>x[0]).sort((a,b)=>b[0]-a[0])]).filter(x=>x[1].length).sort((a,b)=>b[1][0][0]-a[1][0][0]);
+  xt.replaceChildren(...G.flatMap(([g,f])=>{const li=f.map(([,h,n,s],i)=>el('li',{hidden:i>3&&f.length>5},el('a',{href:h,textContent:n}),el('small',{textContent:s})));
+   return[el('h2',{className:'gh'},g+' ',el('small',{textContent:f.length+'개'})),el('ul',{},...li),...(f.length>5?[el('button',{type:'button',className:'btn',textContent:f.length-4+'개 더 보기',onclick(){li.forEach(x=>x.hidden=false);this.remove()}})]:[])]}));xt.hidden=!G.length}
+ return xt.hidden?0:1}
 function show(){const t=terms(),z=F.r&&$$('select[data-f="r"] option',flt).find(o=>o.value===F.r),zone=z&&z.dataset.in?z.dataset.in.split(','):[F.r];let c=0;if(asked!==t.join()){asked=t.join();order()}
  for(const e of rows){const s=e.r?e.r.c:'always',ok=t.every(x=>hit(e,x))&&(!F.x||(' '+e.dataset.x+' ').includes(` ${F.x} `))&&(!F.y||(' '+e.dataset.y+' ').includes(` ${F.y} `))&&(!F.s||e.dataset.k===F.s)&&(!F.m||(','+e.dataset.m+',').includes(','+F.m+',')||(e.r&&e.r.d&&e.r.d.getMonth()+1===+F.m&&e.r.c!=='past'))&&(!F.r||zone.includes(e.dataset.r))&&(!F.st||(F.st==='saved'?saved.includes(e.dataset.id):s===F.st||F.st==='open'&&!!(e.r&&e.r.go)));e.hidden=!ok;c+=ok}
- $('#n').textContent=c;$('#rst').hidden=!['q','s','m','r','st','x','y'].some(k=>F[k]);$('#none').hidden=c>0;$('#none').textContent=F.st==='saved'&&!saved.length?'아직 저장한 것이 없어요. 목록에서 책갈피를 누르면 여기에 모여요.':'조건에 맞는 것이 없어요. 조건을 하나씩 풀어 보세요.';
+ const lone=wide(t)&&!c&&!['s','m','r','st','x','y'].some(k=>F[k]);$('.res').hidden=$('#list').hidden=lone;
+ $('#n').textContent=c;$('#rst').hidden=!['q','s','m','r','st','x','y'].some(k=>F[k]);$('#none').hidden=c>0||lone;$('#none').textContent=F.st==='saved'&&!saved.length?'아직 저장한 것이 없어요. 목록에서 책갈피를 누르면 여기에 모여요.':t.length&&!['s','m','r','st','x','y'].some(k=>F[k])?'찾은 것이 없어요. 낱말을 줄이거나 바꿔 보세요.':'조건에 맞는 것이 없어요. 조건을 하나씩 풀어 보세요.';
  $('#q').value!==F.q&&($('#q').value=F.q);$$('[data-f]',flt).forEach(b=>b.setAttribute('aria-pressed',(F[b.dataset.f]||'')===b.dataset.v));$$('select[data-f]',flt).forEach(x=>x.value=F[x.dataset.f]||'');
  $$('.srt button').forEach(b=>b.setAttribute('aria-pressed',(F.o||'')===b.dataset.v));
  $$('.tabs a').forEach(a=>a.dataset.t===(F.st==='saved'?'my':'find')?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
