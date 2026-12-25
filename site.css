@@ -44,6 +44,7 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.9;stroke
 .hero .pre{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:14px;font-size:13.5px;color:var(--ink2)}
 .pill{display:inline-flex;gap:5px;align-items:center;border:1px solid var(--line2);border-radius:20px;padding:4px 12px}.pill b{color:var(--ink)}a.pill:hover{border-color:var(--ink)}
 .hero .go{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.hero .srch{flex-basis:300px}
 .srch{display:flex;flex:1 1 380px;height:58px;border:1px solid #868e96;border-radius:12px;align-items:center;overflow:hidden;background:#fff}
 .srch svg{font-size:21px;margin-left:20px;color:var(--ink2)}
 .srch input{flex:1;height:100%;border:0;background:none;padding:0 12px;outline:0;font-size:17px;appearance:none}

@@ -4,6 +4,68 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:여행가들
 BEGIN:VEVENT
+UID:countdown-busan-day-20261231@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:카운트다운 부산
+DESCRIPTION:https://www.countdownbusan.co.kr/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ganjeolgot-day-20261231@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:간절곶 해맞이
+DESCRIPTION:https://www.ucf.or.kr:478/culturearts/festival_01.html\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:homigot-day-20261231@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:호미곶 한민족해맞이축전
+DESCRIPTION:https://www.pohang.go.kr/phtour/wmap/festival/view.do?menu_id
+ x=75&org_code=0001&date_type=2&cm_idx=2168\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hyangiram-day-20261231@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:여수향일암일출제
+DESCRIPTION:https://www.yeosu.go.kr/tour/information/news/tour_news?idx=1
+ 6152&mode=view\n날짜는 바뀔 수 있어요. 공식 안내를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seongsan-day-20261231@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:성산일출축제
+DESCRIPTION:https://www.sunrisefestival.kr/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chilgapsan-day-20270101@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270215
+SUMMARY:칠갑산 얼음분수축제
+DESCRIPTION:https://alpsvill.com/\n날짜는 바뀔 수 있어요. 공식
+  안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:songeo-day-20270108@travel.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -11,6 +73,26 @@ DTEND;VALUE=DATE:20270210
 SUMMARY:평창송어축제
 DESCRIPTION:https://festival700.or.kr/\n날짜는 바뀔 수 있어요. 
  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hongcheon-day-20270108@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270125
+SUMMARY:홍천강 꽁꽁축제
+DESCRIPTION:https://xn--9y5b95fmvab9w.kr/Home/H60000/festival\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeongyang-day-20270108@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270125
+SUMMARY:영양 꽁꽁겨울축제
+DESCRIPTION:http://yywinter.kr/\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -32,6 +114,46 @@ SUMMARY:철원 한탄강 얼음트레킹
 DESCRIPTION:https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fs
  tvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gunbam-day-20270120@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270125
+SUMMARY:겨울공주 군밤축제
+DESCRIPTION:https://www.gongjugunbam.com/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daegwallyeong-day-20270129@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270210
+SUMMARY:대관령눈꽃축제
+DESCRIPTION:https://www.snowfestival.net/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taebaek-day-20270130@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270210
+SUMMARY:태백산눈축제
+DESCRIPTION:https://www.taebaeksnow.com/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:nonsan-expo-day-20270226@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270322
+SUMMARY:논산세계딸기산업엑스포
+DESCRIPTION:https://www.2027nonsanexpo.or.kr/kor.do\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
