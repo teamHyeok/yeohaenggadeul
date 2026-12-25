@@ -176,4 +176,75 @@ DESCRIPTION:https://firefestivaljeju.com/\n날짜는 바뀔 수 있어요
  . 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:goyang-day-20270430@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270517
+SUMMARY:고양국제꽃박람회
+DESCRIPTION:https://www.gief.or.kr/main/?mc_code=1018\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chunhyang-day-20270430@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270507
+SUMMARY:춘향제
+DESCRIPTION:https://www.chunhyang.org/\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seokjangni-day-20270501@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:공주 석장리 구석기축제
+DESCRIPTION:http://www.gspf.kr/\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeondeung-day-20270508@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:연등회
+DESCRIPTION:https://www.llf.or.kr:443/info/schedule.php\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eobang-day-20270514@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:광안리어방축제
+DESCRIPTION:https://www.suyeong.go.kr/festival/index.suyeong\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yugu-suguk-day-20270618@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:공주 유구색동수국정원 꽃축제
+DESCRIPTION:https://www.gongju.go.kr/prog/tursmCn/tour/sub03_01_07/view.d
+ o?cntno=66\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baekje-day-20271001@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271012
+SUMMARY:백제문화제
+DESCRIPTION:https://gongju.baekje.org/\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
