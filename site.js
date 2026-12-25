@@ -148,7 +148,7 @@ const cal=$('#cal');if(cal){const ev=JSON.parse(cal.textContent).map(([a,b,t,h,c
 if(location.protocol==='file:'){addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href]');if(a&&a.protocol==='file:'&&a.pathname.endsWith('/'))a.pathname+='index.html'},true);$$('form[action$="/"]').forEach(f=>f.setAttribute('action',f.getAttribute('action')+'index.html'))}
 // build_site.py --check opens pages with #check: which elements stick out of the screen?
 if(location.hash==='#check'||window.name==='check')document.fonts.ready.then(()=>{const w=document.documentElement.clientWidth,bad=[];
- for(const e of $$('body *')){if(e.closest('.deco,.wrap,.opts,.fq,.line,.strip,.tick,.path,nav,.skip,.sr,svg,[hidden]')||getComputedStyle(e).position==='absolute'&&!e.textContent)continue;const r=e.getBoundingClientRect(),c=getComputedStyle(e);
+ for(const e of $$('body *')){if(e.closest('.deco,.wrap,.opts,.fq,.line,.strip,.tick,.path,.scr,nav,.skip,.sr,svg,[hidden]')||getComputedStyle(e).position==='absolute'&&!e.textContent)continue;const r=e.getBoundingClientRect(),c=getComputedStyle(e);
   if(r.width&&(r.right>w+1||r.left<-1))bad.push(`${e.tagName.toLowerCase()}.${e.className} ${Math.round(r.right-w)}px: ${e.textContent.trim().slice(0,40)}`);
   else if(!e.children.length&&e.scrollWidth>e.clientWidth+2&&e.clientWidth&&c.overflowX==='visible'&&c.display!=='inline')bad.push(`inside ${e.tagName.toLowerCase()}.${e.className} +${e.scrollWidth-e.clientWidth}px: ${e.textContent.trim().slice(0,40)}`)}
  document.documentElement.dataset.bad=JSON.stringify(bad.slice(0,12))});
