@@ -13,5 +13,10 @@ DESCRIPTION:https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fs
  tvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:철원 한탄강 얼음트레킹
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
