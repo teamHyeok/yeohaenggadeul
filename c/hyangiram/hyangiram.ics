@@ -11,8 +11,13 @@ DTEND;VALUE=DATE:20270102
 SUMMARY:여수향일암일출제
 DESCRIPTION:https://www.yeosu.go.kr/tour/information/news/tour_news?idx=1
  6152&mode=view\n날짜는 바뀔 수 있어요. 공식 안내를 확인
- 하세요.
+ 하세요.\n정리한 쪽: https://yeohaenggadeul.com/c/hyangiram/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:여수향일암일출제
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:여수향일암일출제

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:중랑 서울장미축제
+BEGIN:VEVENT
+UID:seoul-rose-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:중랑 서울장미축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.5.15에 열렸어요.\nhttps://www.jnfac
+ .or.kr/rose/contents/1461\n정리한 쪽: https://yeohaenggadeul.com/c/s
+ eoul-rose/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:중랑 서울장미축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

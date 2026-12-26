@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:밀양아리랑대축제
+BEGIN:VEVENT
+UID:miryang-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:밀양아리랑대축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.5.7에 열렸어요.\nhttps://www.ariran
+ g.or.kr/content/01introduce/01_01.php\n정리한 쪽: https://yeohaengga
+ deul.com/c/miryang/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:밀양아리랑대축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

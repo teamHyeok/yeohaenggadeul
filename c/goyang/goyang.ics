@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270517
 SUMMARY:고양국제꽃박람회
 DESCRIPTION:https://www.gief.or.kr/main/?mc_code=1018\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /yeohaenggadeul.com/c/goyang/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고양국제꽃박람회
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:고양국제꽃박람회

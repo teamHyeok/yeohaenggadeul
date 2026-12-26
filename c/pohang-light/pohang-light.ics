@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:포항국제불빛축제
+BEGIN:VEVENT
+UID:pohang-light-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270921
+SUMMARY:포항국제불빛축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.11.19에 열렸어요.\nhttps://phcf.or.
+ kr/phcf/festival/submain.do?festival_id=FST_LIGHT_2026_001\n정리한 
+ 쪽: https://yeohaenggadeul.com/c/pohang-light/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:포항국제불빛축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

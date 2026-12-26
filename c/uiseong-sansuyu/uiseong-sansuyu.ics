@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:의성 산수유마을 꽃맞이 행사
+BEGIN:VEVENT
+UID:uiseong-sansuyu-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:의성 산수유마을 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.3.21에 열렸어요.\nhttps://www.usc.g
+ o.kr/tour/page.do?mnu_uid=2188\n정리한 쪽: https://yeohaenggadeul.co
+ m/c/uiseong-sansuyu/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:의성 산수유마을 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

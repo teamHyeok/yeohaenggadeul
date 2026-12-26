@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:간절곶 해맞이
 DESCRIPTION:https://www.ucf.or.kr:478/culturearts/festival_01.html\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://yeohaenggadeul.com/c/ganjeolgot/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:간절곶 해맞이
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:간절곶 해맞이

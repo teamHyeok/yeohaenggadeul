@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:삼척정월대보름제
+BEGIN:VEVENT
+UID:samcheok-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:삼척정월대보름제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.2.27에 열렸어요.\nhttps://www.samch
+ eok.go.kr/01511.web?amode=view&idx=9&cpage=2\n정리한 쪽: https://yeo
+ haenggadeul.com/c/samcheok/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:삼척정월대보름제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

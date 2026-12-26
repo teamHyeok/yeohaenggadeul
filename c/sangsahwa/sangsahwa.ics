@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:영광불갑산상사화축제
+BEGIN:VEVENT
+UID:sangsahwa-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+SUMMARY:영광불갑산상사화축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.9.18에 열렸어요.\nhttps://www.yeong
+ gwang.go.kr/tour/762\n정리한 쪽: https://yeohaenggadeul.com/c/sangsa
+ hwa/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:영광불갑산상사화축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

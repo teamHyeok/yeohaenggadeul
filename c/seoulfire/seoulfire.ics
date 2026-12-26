@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울세계불꽃축제
+BEGIN:VEVENT
+UID:seoulfire-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:서울세계불꽃축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.9.5에 열렸어요.\nhttps://www.hanwha
+ fireworks.com/\n정리한 쪽: https://yeohaenggadeul.com/c/seoulfire/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울세계불꽃축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

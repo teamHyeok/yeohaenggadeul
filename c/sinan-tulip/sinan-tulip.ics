@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:신안 섬 튤립축제
+BEGIN:VEVENT
+UID:sinan-tulip-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:신안 섬 튤립축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.4.10에 열렸어요.\nhttps://www.shina
+ n.go.kr/home/tour/shian_event/theme_tour_15_15/theme_tour_15_11/theme_to
+ ur_15_10_02/page.wscms\n정리한 쪽: https://yeohaenggadeul.com/c/sina
+ n-tulip/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:신안 섬 튤립축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

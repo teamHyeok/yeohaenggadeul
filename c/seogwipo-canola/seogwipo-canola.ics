@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서귀포유채꽃축제
+BEGIN:VEVENT
+UID:seogwipo-canola-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:서귀포유채꽃축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.4.4에 열렸어요.\nhttps://www.sgpcan
+ ola.com/\n정리한 쪽: https://yeohaenggadeul.com/c/seogwipo-canola/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서귀포유채꽃축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

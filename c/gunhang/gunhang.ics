@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:진해군항제
+BEGIN:VEVENT
+UID:gunhang-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:진해군항제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.3.27에 열렸어요.\nhttps://korean.vi
+ sitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=43c334af-9024-4c
+ 3f-8742-39f57db887f6\n정리한 쪽: https://yeohaenggadeul.com/c/gunhan
+ g/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:진해군항제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

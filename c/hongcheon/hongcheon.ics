@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270125
 SUMMARY:홍천강 꽁꽁축제
 DESCRIPTION:https://xn--9y5b95fmvab9w.kr/Home/H60000/festival\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://yeohaenggadeul.com/c/hongcheon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:홍천강 꽁꽁축제
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:홍천강 꽁꽁축제

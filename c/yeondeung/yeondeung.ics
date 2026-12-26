@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270510
 SUMMARY:연등회
 DESCRIPTION:https://www.llf.or.kr:443/info/schedule.php\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //yeohaenggadeul.com/c/yeondeung/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:연등회
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:연등회

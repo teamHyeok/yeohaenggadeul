@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:곡성세계장미축제
+BEGIN:VEVENT
+UID:gokseong-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:곡성세계장미축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.5.22에 열렸어요.\nhttps://www.gokse
+ ong.go.kr/tour/festivity/rose\n정리한 쪽: https://yeohaenggadeul.com
+ /c/gokseong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:곡성세계장미축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

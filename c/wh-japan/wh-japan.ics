@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:일본 워킹홀리데이
+BEGIN:VEVENT
+UID:wh-japan-look-2027@travel.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:일본 워킹홀리데이 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.19에 신청을 시작했어요.\nhttp
+ s://whic.mofa.go.kr/whic/nation/info.jsp?boardNo=100012\n정리한 쪽: 
+ https://yeohaenggadeul.com/c/wh-japan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:일본 워킹홀리데이 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

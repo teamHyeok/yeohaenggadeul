@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:근로자 휴가지원사업
+BEGIN:VEVENT
+UID:vacation-fund-look-2027@travel.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:근로자 휴가지원 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.30에 신청을 시작했어요.\nhttp
+ s://vacation.visitkorea.or.kr/\n정리한 쪽: https://yeohaenggadeul.co
+ m/c/vacation-fund/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:근로자 휴가지원 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

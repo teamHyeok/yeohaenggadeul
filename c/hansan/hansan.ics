@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:통영한산대첩축제
+BEGIN:VEVENT
+UID:hansan-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:통영한산대첩축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.8.12에 열렸어요.\nhttps://www.hansa
+ nf.org/intro/info.php\n정리한 쪽: https://yeohaenggadeul.com/c/hansa
+ n/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:통영한산대첩축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

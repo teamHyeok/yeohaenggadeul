@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:진도 신비의 바닷길 축제
+BEGIN:VEVENT
+UID:jindo-road-look-2027@travel.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:진도 신비의 바닷길 축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.4.17에 열렸어요.\nhttps://www.jindo
+ .go.kr/tour/sub.cs?m=94\n정리한 쪽: https://yeohaenggadeul.com/c/jin
+ do-road/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:진도 신비의 바닷길 축제 새 날짜 나왔는지 보
+ 기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

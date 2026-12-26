@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:영등포 여의도 봄꽃축제
+BEGIN:VEVENT
+UID:yeouido-look-2027@travel.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:여의도 봄꽃축제 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.4.3에 열렸어요.\nhttps://www.ydp.go
+ .kr/tour/contents.do?key=6107&\n정리한 쪽: https://yeohaenggadeul.co
+ m/c/yeouido/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:여의도 봄꽃축제 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:추석 기차표 예매
+BEGIN:VEVENT
+UID:ktx-chuseok-look-2027@travel.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:추석 기차표 예매 신청 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.7에 신청을 시작했어요.\nhttps
+ ://www.korail.com\n정리한 쪽: https://yeohaenggadeul.com/c/ktx-chuse
+ ok/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:추석 기차표 예매 신청 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

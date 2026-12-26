@@ -5,63 +5,69 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:여행가들 강원 축제 일정
 BEGIN:VEVENT
 UID:songeo-day-20270108@travel.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270210
 SUMMARY:평창송어축제
 DESCRIPTION:https://festival700.or.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul
+ .com/c/songeo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hongcheon-day-20270108@travel.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270125
 SUMMARY:홍천강 꽁꽁축제
 DESCRIPTION:https://xn--9y5b95fmvab9w.kr/Home/H60000/festival\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://yeohaenggadeul.com/c/hongcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sancheoneo-day-20270109@travel.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270201
 SUMMARY:얼음나라화천 산천어축제
 DESCRIPTION:https://www.narafestival.com/01_icenara/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /yeohaenggadeul.com/c/sancheoneo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hantangang-day-20270116@travel.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270215
 SUMMARY:철원 한탄강 얼음트레킹
 DESCRIPTION:https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fs
  tvlCntntsId=e545101d-5bed-4a95-85c2-9ad0b15a84a6\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://yeo
+ haenggadeul.com/c/hantangang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daegwallyeong-day-20270129@travel.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270210
 SUMMARY:대관령눈꽃축제
 DESCRIPTION:https://www.snowfestival.net/\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggade
+ ul.com/c/daegwallyeong/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taebaek-day-20270130@travel.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270210
 SUMMARY:태백산눈축제
 DESCRIPTION:https://www.taebaeksnow.com/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeu
+ l.com/c/taebaek/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

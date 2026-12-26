@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:안동국제탈춤페스티벌
+BEGIN:VEVENT
+UID:talchum-look-2027@travel.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270727
+SUMMARY:안동국제탈춤페스티벌 새 날짜 나왔는지 보기
+DESCRIPTION:지난번에는 2026.9.24에 열렸어요.\nhttps://www.maskd
+ ance.com/2024/main.asp\n정리한 쪽: https://yeohaenggadeul.com/c/talc
+ hum/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:안동국제탈춤페스티벌 새 날짜 나왔는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

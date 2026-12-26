@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270210
 SUMMARY:평창송어축제
 DESCRIPTION:https://festival700.or.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul
+ .com/c/songeo/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:평창송어축제
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:평창송어축제
