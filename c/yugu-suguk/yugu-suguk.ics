@@ -9,9 +9,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270621
 SUMMARY:공주 유구색동수국정원 꽃축제
-DESCRIPTION:https://www.gongju.go.kr/prog/tursmCn/tour/sub03_01_07/view.d
- o?cntno=66\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
- 세요.\n정리한 쪽: https://yeohaenggadeul.com/c/yugu-suguk/
+DESCRIPTION:유구색동수국정원\nhttps://www.gongju.go.kr/prog/tursm
+ Cn/tour/sub03_01_07/view.do?cntno=66\n날짜는 바뀔 수 있어요. 
+ 공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul
+ .com/c/yugu-suguk/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270210
 SUMMARY:태백산눈축제
-DESCRIPTION:https://www.taebaeksnow.com/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeu
- l.com/c/taebaek/
+DESCRIPTION:태백산국립공원\nhttps://www.taebaeksnow.com/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://yeohaenggadeul.com/c/taebaek/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

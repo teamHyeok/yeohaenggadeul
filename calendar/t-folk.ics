@@ -1,0 +1,61 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:여행가들 전통문화와 역사 축제 일정
+BEGIN:VEVENT
+UID:wangin-day-20270403@travel.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270412
+SUMMARY:영암왕인문화축제 (예정)
+DESCRIPTION:왕인박사유적지 일원\nhttp://xn--z92bx8p2oarkp2cf2ag4
+ z0sr.kr\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://yeohaenggadeul.com/c/wangin/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chunhyang-day-20270430@travel.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270507
+SUMMARY:춘향제
+DESCRIPTION:남원 광한루원\nhttps://www.chunhyang.org/\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://yeohaenggadeul.com/c/chunhyang/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seokjangni-day-20270501@travel.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:공주 석장리 구석기축제
+DESCRIPTION:석장리박물관\nhttp://www.gspf.kr/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ye
+ ohaenggadeul.com/c/seokjangni/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeondeung-day-20270508@travel.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270510
+SUMMARY:연등회
+DESCRIPTION:서울 종로\nhttps://www.llf.or.kr:443/info/schedule.php\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://yeohaenggadeul.com/c/yeondeung/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baekje-day-20271001@travel.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271012
+SUMMARY:백제문화제
+DESCRIPTION:공주 금강신관공원\nhttps://gongju.baekje.org/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://yeohaenggadeul.com/c/baekje/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

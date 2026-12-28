@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20271001
 DTEND;VALUE=DATE:20271012
 SUMMARY:백제문화제
-DESCRIPTION:https://gongju.baekje.org/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul
- .com/c/baekje/
+DESCRIPTION:공주 금강신관공원\nhttps://gongju.baekje.org/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://yeohaenggadeul.com/c/baekje/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

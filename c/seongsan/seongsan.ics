@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:성산일출축제
-DESCRIPTION:https://www.sunrisefestival.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://yeohaengg
- adeul.com/c/seongsan/
+DESCRIPTION:제주 성산일출봉\nhttps://www.sunrisefestival.kr/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://yeohaenggadeul.com/c/seongsan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

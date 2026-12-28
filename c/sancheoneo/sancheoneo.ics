@@ -2,25 +2,25 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
-X-WR-CALNAME:얼음나라화천 산천어축제
+X-WR-CALNAME:화천산천어축제
 BEGIN:VEVENT
 UID:sancheoneo-day-20270109@travel.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270201
-SUMMARY:얼음나라화천 산천어축제
-DESCRIPTION:https://www.narafestival.com/01_icenara/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /yeohaenggadeul.com/c/sancheoneo/
+SUMMARY:화천산천어축제
+DESCRIPTION:화천 화천천\nhttps://www.narafestival.com/01_icenara/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://yeohaenggadeul.com/c/sancheoneo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:얼음나라화천 산천어축제
+DESCRIPTION:화천산천어축제
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:얼음나라화천 산천어축제
+DESCRIPTION:화천산천어축제
 TRIGGER:-PT14H
 END:VALARM
 END:VEVENT

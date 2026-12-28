@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270125
 SUMMARY:영양 꽁꽁겨울축제
-DESCRIPTION:http://yywinter.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul.com/c/
- yeongyang/
+DESCRIPTION:영양 현리 빙상장\nhttp://yywinter.kr/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://yeohaenggadeul.com/c/yeongyang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

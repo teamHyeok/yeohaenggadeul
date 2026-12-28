@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270506
 SUMMARY:공주 석장리 구석기축제
-DESCRIPTION:http://www.gspf.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul.com/c/
- seokjangni/
+DESCRIPTION:석장리박물관\nhttp://www.gspf.kr/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ye
+ ohaenggadeul.com/c/seokjangni/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

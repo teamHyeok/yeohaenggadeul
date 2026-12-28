@@ -4,19 +4,24 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:영암왕인문화축제
 BEGIN:VEVENT
-UID:wangin-look-2027@travel.gadeul
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270203
-DTEND;VALUE=DATE:20270204
-SUMMARY:영암왕인문화축제 새 날짜 나왔는지 보기
-DESCRIPTION:지난번에는 2026.4.4에 열렸어요.\nhttp://xn--z92bx8p
- 2oarkp2cf2ag4z0sr.kr\n정리한 쪽: https://yeohaenggadeul.com/c/wangin
- /
+UID:wangin-day-20270403@travel.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270412
+SUMMARY:영암왕인문화축제 (예정)
+DESCRIPTION:왕인박사유적지 일원\nhttp://xn--z92bx8p2oarkp2cf2ag4
+ z0sr.kr\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://yeohaenggadeul.com/c/wangin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:영암왕인문화축제 새 날짜 나왔는지 보기
-TRIGGER:PT9H
+DESCRIPTION:영암왕인문화축제 (예정)
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:영암왕인문화축제 (예정)
+TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
