@@ -435,6 +435,9 @@ td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}td:f
 #changes li>a:not(:first-child),#changes .lk{display:inline-flex;align-items:center;min-height:44px;margin-right:14px}
 #changes del{color:var(--ink2)}#changes strong{color:var(--brand)}
 
+#my .gi[data-sif-options]:not([hidden]){display:block;color:var(--ink);font-weight:600}
+#my .sif-line{display:block}
+
 /* this site only */
 #wh-ready{border-block:1px solid var(--line2);margin-top:20px;padding:16px 0;font-size:15px}
 #wh-ready h2{font-size:18px;font-weight:750;margin-bottom:9px}
@@ -447,3 +450,10 @@ td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}td:f
 #wh-ready input[type=date]{font:inherit;font-size:16px;display:block;min-width:0;width:100%;padding:8px;min-height:44px;border:1px solid var(--line);border-radius:8px;background:#fff}
 #wh-warning:not(:empty){padding-top:8px;font-weight:650}
 #wh-download{display:flex;justify-content:center;margin-top:12px;color:var(--brand);background:#fff;min-height:44px}
+
+/* Keep the expected opening and the last confirmed window separate on small screens. */
+@media(max-width:767px){
+ .row[data-k="save"] .st [data-u]{min-width:0;white-space:normal;overflow-wrap:anywhere}
+ .row[data-k="save"] .st [data-u]>span{display:block}
+ .row[data-k="save"] .st [data-u]>span+span::before{content:none}
+}
