@@ -4,63 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:여행가들
 BEGIN:VEVENT
-UID:countdown-busan-day-20261231@travel.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:카운트다운 부산
-DESCRIPTION:부산 광안리\nhttps://www.countdownbusan.co.kr/\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
- 쪽: https://yeohaenggadeul.com/c/countdown-busan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ganjeolgot-day-20261231@travel.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:간절곶 해맞이
-DESCRIPTION:울주 간절곶\nhttps://www.ucf.or.kr:478/culturearts/festi
- val_01.html\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
- 세요.\n정리한 쪽: https://yeohaenggadeul.com/c/ganjeolgot/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:homigot-day-20261231@travel.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:호미곶 한민족해맞이축전
-DESCRIPTION:포항 호미곶\nhttps://www.pohang.go.kr/phtour/wmap/festiv
- al/view.do?menu_idx=75&org_code=0001&date_type=2&cm_idx=2168\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://yeohaenggadeul.com/c/homigot/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:hyangiram-day-20261231@travel.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:여수향일암일출제
-DESCRIPTION:여수 향일암\nhttps://www.yeosu.go.kr/tour/information/ne
- ws/tour_news?idx=16152&mode=view\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.\n정리한 쪽: https://yeohaenggadeul.com/c
- /hyangiram/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:seongsan-day-20261231@travel.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270102
-SUMMARY:성산일출축제
-DESCRIPTION:제주 성산일출봉\nhttps://www.sunrisefestival.kr/\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
- 한 쪽: https://yeohaenggadeul.com/c/seongsan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:chilgapsan-day-20270101@travel.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
